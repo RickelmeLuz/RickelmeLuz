@@ -32,7 +32,7 @@ Meu objetivo é atuar como Desenvolvedor Backend Júnior ou Analista de Sistemas
 
 ## Formação e cursos
 
-- 🎓 **Bacharelado em Ciência da Computação**, cursando
+- 🎓 **Bacharelado em Ciência da Computação**
 - 💻 **Programador de Sistemas**, Senac Piauí, em conclusão
 - 🗃️ **Administrador de Banco de Dados**, Senac Piauí, 200 horas
 - 🐍 **Python Essentials 1**, Cisco Networking Academy
