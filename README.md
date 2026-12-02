@@ -1,6 +1,6 @@
 # Oi, eu sou Rickelme Kauã! 👋
 
-Estudante de Ciência da Computação, com experiência em suporte de TI, análise de sistemas e banco de dados.
+Recém-formado Ciência da Computação, com experiência em suporte de TI, análise de sistemas e banco de dados.
 
 Meu objetivo é atuar como Desenvolvedor Backend Júnior ou Analista de Sistemas, utilizando Python, SQL, APIs e modelagem de dados.
 
