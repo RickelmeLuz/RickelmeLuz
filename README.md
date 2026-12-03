@@ -25,8 +25,8 @@ Meu objetivo é atuar como Desenvolvedor Backend Júnior ou Analista de Sistemas
 - SQL e PL/SQL
 - Oracle Database
 - Modelagem de banco de dados
-- HTML e CSS em aprendizado
-- Git e GitHub em aprendizado
+- HTML e CSS 
+- Git e GitHub 
 
 ---
 
